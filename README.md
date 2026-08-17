@@ -1,3 +1,5 @@
+
+
 <div style="text-align:center"><h1>HMMC<br/></h1>
 <h2>Paper: End-to-end Pre-training with Hierarchical Matching and Momentum Contrast for Text-Video Retrieval</h2>
 </div>
@@ -122,7 +124,7 @@ main_task_retrieval.py --do_eval --num_thread_reader=8 \
 --task retrieval --dataset vatex --language english \
 --init_model ckpts/vatex/VTM0.85_FTM0.15_cross3_frame30_8GPU_pretrain/pytorch_model.bin.4
 ```
-to test model on VATEX in Chinese with 1 GPU.
+to test model on VATEX in English with 1 GPU.
 
 ## Test Model Checkpoint
 We provide three models pre-trained on CHVTT, and then fine-tuned on MSR-VTT, VATEX-English and VATEX-Chinese.
